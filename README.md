@@ -45,7 +45,7 @@ The CSV files are included only so the experiments can be reproduced. They remai
 Python 3.11 or later is required for the pinned package versions.
 
 ```bash
-git clone https://github.com/HuyBui1304/ACUTE.git
+git clone https://github.com/AMaDaS-Reaseach-Team/ACUTE.git
 cd ACUTE
 python3 -m venv .venv
 source .venv/bin/activate
