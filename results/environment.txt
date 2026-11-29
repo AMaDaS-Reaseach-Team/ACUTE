@@ -1,0 +1,11 @@
+Date      : 2026-11-29 08:20 UTC
+Platform  : macOS-26.5.2-arm64-arm-64bit-Mach-O
+Model     : Mac15,12
+CPU       : Apple M3
+Memory    : 16 GB
+Python    : 3.13.18 (/Users/huybui/Desktop/ACUTE/.venv/bin/python3)
+numpy     : 2.5.3
+scipy     : 1.18.1
+sklearn   : 1.9.1
+pandas    : 3.0.5
+matplotlib: 3.11.2

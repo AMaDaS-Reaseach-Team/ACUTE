@@ -1,0 +1,10 @@
+Dataset,eps,MinPts
+Diabetes,0.3,7
+Heart Disease,0.6,20
+Breast Cancer,0.4,15
+Fetal Health,0.8,5
+Parkinson,0.4,7
+AIDS,0.7,20
+Heart Failure,0.4,20
+Thyroid,0.1,15
+Lung Cancer,1.5,15
